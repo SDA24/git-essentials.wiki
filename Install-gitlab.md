@@ -49,3 +49,9 @@ services:
       - '$GITLAB_HOME/logs:/var/log/gitlab'
       - '$GITLAB_HOME/data:/var/opt/gitlab'
     shm_size: '256m'
+
+```
+
+
+**In the same directory as docker-compose.yml, start GitLab:**  
+`docker compose up -d`
