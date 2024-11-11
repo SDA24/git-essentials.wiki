@@ -41,9 +41,9 @@ services:
         external_url 'http://gitlab.example.com:8929'
         gitlab_rails['gitlab_shell_ssh_port'] = 2424
     ports:
-      - '8929:8929'
-      - '443:443'
-      - '2424:22'
+      - '192.168.167.24:8929:8929'
+      - '192.168.167.24:443:443'
+      - '192.168.167.24:2424:22'
     volumes:
       - '$GITLAB_HOME/config:/etc/gitlab'
       - '$GITLAB_HOME/logs:/var/log/gitlab'
