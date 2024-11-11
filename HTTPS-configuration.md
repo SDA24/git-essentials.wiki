@@ -22,8 +22,18 @@ search external_url.
 
 `sudo cp gitlab.example.com.key gitlab.example.com.crt /etc/gitlab/ssl/`
 
-specify the path:
+4. Specify the path:
 
 `nginx['ssl_certificate'] = "/etc/gitlab/ssl/gitlab.example.com.crt"`
 
 `nginx['ssl_certificate_key'] = "/etc/gitlab/ssl/gitlab.example.com.key"`
+
+5. Reconfigure GitLab:
+
+`sudo gitlab-ctl reconfigure`
+
+6. Enable HSTS
+
+`nginx['custom_nginx_config'] = "add_header Strict-Transport-Security 'max-age=31536000; includeSubDomains; preload' always;"`
+
+`sudo gitlab-ctl reconfigure`
