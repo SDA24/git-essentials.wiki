@@ -1,1 +1,10 @@
 [Database connection](https://github.com/SDA24/git-essentials/wiki/Database-connection)
+
+
+***
+
+[HTTPS configuration](https://github.com/SDA24/git-essentials/wiki/HTTPS-configuration)
+
+
+***
+
