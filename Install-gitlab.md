@@ -35,6 +35,11 @@ services:
     image: gitlab/gitlab-ee:<version>-ee.0
     container_name: gitlab
     restart: always
+    deploy:
+      resources:
+        limits:
+          cpus: 6
+          memory: 6G
     hostname: 'gitlab.example.com'
     environment:
       GITLAB_OMNIBUS_CONFIG: |
